@@ -1,8 +1,8 @@
 ## BufferedReader Example
 
 
-`BufferedReader inputReader = null;`
-`try {
+`BufferedReader inputReader = null;
+try {
     inputReader = new BufferedReader(new FileReader("testFile.txt"));
 
     // code to process the input file

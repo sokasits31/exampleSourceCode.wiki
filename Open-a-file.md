@@ -1,5 +1,6 @@
 ## BufferedReader Example
 
+
 `BufferedReader inputReader = null;
 try {
     inputReader = new BufferedReader(new FileReader("testFile.txt"));
@@ -31,4 +32,5 @@ try {
         }
     } catch (Exception exception) {
         exception.printStackTrace();
-    }`
+    }
+`

@@ -1,2 +1,4 @@
 # Sokasits coding examples
 
+[Open and read a test file](https://github.com/sokasits31/exampleSourceCode/wiki/Open-a-file)
+

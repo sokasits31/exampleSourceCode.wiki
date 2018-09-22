@@ -1,32 +1,34 @@
-`BufferedReader inputReader = null;`
-`try {`
-    `inputReader = new BufferedReader(new FileReader("testFile.txt"));`
+### BufferReader Example...
 
-    `// code to process the input file`
+    BufferedReader inputReader = null;
+    try {
+        inputReader = new BufferedReader(new FileReader("testFile.txt"));
 
-    `// Declare a String variable to hold the current line`
-    `String line = null;`
+        // code to process the input file
 
-    `while (inputReader.ready()) {`
-        `// read each line in here`
-        `line = inputReader.readLine();`
+        // Declare a String variable to hold the current line
+        String line = null;
 
-        `// now process the line in some way`
-        `// this will usually be in another method that`
-        `// we pass the line to.`
-    `}`
+        while (inputReader.ready()) {
+            // read each line in here
+            line = inputReader.readLine();
 
-`} catch (FileNotFoundException fileNotFound) {`
-    `fileNotFound.printStackTrace();`
-`} catch (IOException ioException) {`
-    `ioException.printStackTrace();`
-`} catch (Exception exception) {`
-    `exception.printStackTrace();`
-`} finally {`
-    `try {`
-        `if (inputReader != null) {`
-            `inputReader.close();`
-        `}`
-    `} catch (Exception exception) {`
-        `exception.printStackTrace();`
-    `}`
+            // now process the line in some way
+            // this will usually be in another method that
+            // we pass the line to.
+        }
+
+    } catch (FileNotFoundException fileNotFound) {
+        fileNotFound.printStackTrace();
+    } catch (IOException ioException) {
+        ioException.printStackTrace();
+    } catch (Exception exception) {
+        exception.printStackTrace();
+    } finally {
+        try {
+            if (inputReader != null) {
+                inputReader.close();
+            }
+        } catch (Exception exception) {
+            exception.printStackTrace();
+        }

@@ -1,7 +1,8 @@
 # Mavin Dependancies
 
 # POM - Hibernate Dependancies
-```<!-- Add Hibernate as a dependency -->
+```
+<!-- Add Hibernate as a dependency -->
 <dependency>
  	<groupId>org.hibernate</groupId>
  	<artifactId>hibernate-core</artifactId>

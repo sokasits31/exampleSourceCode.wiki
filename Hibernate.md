@@ -27,7 +27,9 @@ and
 ### 3. Configure Hibernate
 
 * Add a file must be named: hibernate.cfg.xml (in resources directory)
-** Note:  Do not let Intellij manage hibernate.  Turn off (hit gear icon)
+Note:  Do not let Intellij manage hibernate.  Turn off (hit gear icon)
+Note:  use <mapping class> to control classes
+*
     Defines the connection driver, url, username and password.
     Defines the dialect (Which SQL variant Hibernate should use)
     Defines which classes will be mapped to the database
@@ -35,8 +37,13 @@ and
 
 
 ### 4.Add hibernate annotations to your entity to perform mapping.
+* Example entity with annotations
+* use Hibernate documentation to help with this
+* @Entity - this class is to be controlled by Hibernate
+* @Table - matches your table
+* @Column
+* @Id - Hibernate must have a unique id in order to work.  To reason to put @Column, because the Id is the column name
 
-    Example entity with annotations
 
 Create a DAO using the Hibernate Session Factory to do the CRUD work.
 
